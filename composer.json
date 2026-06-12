@@ -1,6 +1,6 @@
 {
     "name": "engfabiodesalvi/php-variaveis",
-    "version": "1.0.0",
+    
     "autoload": {
         "psr-4": {
             "Engfabiodesalvi\\PhpVariaveis\\": "src/"
