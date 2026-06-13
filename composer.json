@@ -1,6 +1,7 @@
 {
     "name": "engfabiodesalvi/php-variaveis",
-    
+    "description": "Study project on variables and data types in PHP. Projeto de estudo sobre variáveis e tipos de dados em PHP.",
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "Engfabiodesalvi\\PhpVariaveis\\": "src/"
@@ -12,5 +13,9 @@
             "email": "engfabiodesalvi@gmail.com"
         }
     ],
-    "require": {}
+    "scripts": {
+        "start": "php -S localhost:8000",
+        "start_public": "php -S localhost:8000 -t public"
+    },
+    "require": {}    
 }
