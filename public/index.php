@@ -244,6 +244,8 @@ echo "<h2>Exemplo de comparação fraca e forte</h2>"
 // ou
 // $ composer start_public
 
+// Encerrar o serviço do servidor a força
+// $ killall -9 php
 
 // Após adiconar novas classes
 // $ composer dump-autoload
