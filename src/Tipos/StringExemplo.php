@@ -6,6 +6,6 @@ class StringExemplo
 {
     public static function executar(): string
     {
-        return "Curso PHP Merno";
+        return "Curso PHP Moderno";
     }
 }

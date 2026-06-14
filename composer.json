@@ -17,5 +17,8 @@
         "start": "php -S localhost:8000",
         "start_public": "php -S localhost:8000 -t public"
     },
-    "require": {}    
+    "require": {
+        "nesbot/carbon": "^3.11",
+        "ramsey/uuid": "^4.9"
+    }    
 }
